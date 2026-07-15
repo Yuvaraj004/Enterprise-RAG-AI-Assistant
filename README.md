@@ -339,7 +339,6 @@ Similarity Score: 0.94
 M.Sc. Data Science – VIT Vellore
 
 - GitHub: https://github.com/Yuvaraj004
-- LinkedIn: *(Add your LinkedIn profile here)*
 
 ---
 
